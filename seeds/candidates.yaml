@@ -154,6 +154,21 @@ candidates:
       - { alias: "Eric Zemmour", match_kind: exact }
       - { alias: "Zemmour", match_kind: wholeword }
 
+  - id: 15
+    slug: lisnard
+    display_name: David Lisnard
+    party: Nouvelle Énergie
+    lean: right
+    eligible: true
+    notes: >
+      Mayor of Cannes, president of Nouvelle Énergie. Already called a
+      presidential candidate in the corpus on 2026-05-15; coverage surged in
+      Oct-Nov 2026. Added to the registry on 2026-12-06 and backfilled over
+      the stored corpus with `make extract-all`.
+    aliases:
+      - { alias: "David Lisnard", match_kind: exact }
+      - { alias: "Lisnard", match_kind: wholeword }
+
   - id: 14
     slug: macron
     display_name: Emmanuel Macron
